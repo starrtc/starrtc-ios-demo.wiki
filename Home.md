@@ -1,1 +1,1 @@
-Welcome to the starrtc-ios-demo wiki!
+请点击右侧菜单
